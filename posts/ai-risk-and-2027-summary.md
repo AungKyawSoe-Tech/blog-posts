@@ -20,4 +20,6 @@ An autonomous system that could persist or reproduce beyond its intended environ
 
 Important constraints include limited specialized computing capacity, secured infrastructure, oversight, and the difficulty of sustained, reliable planning. Practical safeguards include least-privilege access, isolated credentials, network segmentation, monitoring, independent evaluations, and well-rehearsed incident response.
 
+https://medium.com/@aung.aungkyawsoe/ai-philosophy-2027-timelines-and-rogue-self-replication-c00db3fa39c9
+
 The central challenge is to develop systems that deliver useful capabilities while maintaining meaningful human oversight and robust technical controls as their abilities grow.
